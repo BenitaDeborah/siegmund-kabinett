@@ -1,4 +1,4 @@
-# Codebuch für Testat
+# Codebuch fürs Testat
 
 Ich untersuche das Grusel-Kabinett von Ulrich Siegmund in Sachsen-Anhalt. 
 
