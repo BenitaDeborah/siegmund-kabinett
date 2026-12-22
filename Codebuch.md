@@ -2,10 +2,9 @@
 
 Ich untersuche das Grusel-Kabinett von Ulrich Siegmund in Sachsen-Anhalt. 
 
-### Nodelist
+## Nodelist
 id = Initialen des Vor- und Nachnamen, klein-geschrieben   
-name_short = Abkürzung des Namen   
-name_full = Vor- und Nachname
+name = Vor- Und Nachname oder gängige Bezeichnung einer Organisation/Veranstaltung  
 type = 1 = Person, 2 = Organisation oder ein Treffen/ Veranstaltung   
 sex = 1 = weiblich, 2 = männlich   
 party = Parteizugehörigkeit zum Zeitpunkt der Erhebung, cdu, afd, bsw, etc.  
@@ -13,20 +12,20 @@ birthyear = Geburtsjahr
 function = Kabinett_Siegmund - für alle Minister und die Pressesprecherin  
 
 
-Namens-Erklärungen: 
-Potsdamer-Treffen: Remigrationstreffen in Potsdam
-HDJ: Heimattreue Deutsche Jugend e. V. (HDJ)
-Sezession: Magazin Sezession
-Junge Freiheit: Junge Freiheit Wochenblatt
-CDU: Christlich Demokratische Union (Partei)
-IB: Identitäre Bewegung
-VAG: ​Vereinigung Alter Gothen e.V.
-Pokerrunde: der innere Zirkel um Ulrich Siegmund
-Antaios: Antaios Verlag
+### Namens-Erklärungen:     
+Potsdamer-Treffen: Remigrationstreffen in Potsdam  
+HDJ: Heimattreue Deutsche Jugend e. V. (HDJ)   
+Sezession: Magazin Sezession    
+Junge Freiheit: Junge Freiheit Wochenblatt  
+CDU: Christlich Demokratische Union (Partei)  
+IB: Identitäre Bewegung    
+VAG: ​Vereinigung Alter Gothen e.V
+Pokerrunde: der innere Zirkel um Ulrich Siegmund    
+Antaios: Antaios Verlag   
 Junge Nationalisten: die Jugendorganisation der NPD
 
 
-### Edgelist
+## Edgelist
 from = Sendende ID ungerichtet
 to = Empfänger ungerichtet
 time = Zeitpunkt des Erstkontakt   
@@ -36,16 +35,16 @@ relation = definiert die Art der Beziehung:
 - leader (Verantwortlich)
 - Justiziar (rechtliche Vertretung)
 
-#### Recherche
+## Recherche
 Die Recherche für dieses Netzwerk hat zwischen dem 19.12 und 23.12 stattgefunden und bezieht sich auf die angegebenen Quellen.     
 Der Einfachheit halber, ist die Regierungssprecherin auch ein Teil des Kabinetts von Siegmund, obwohl sie verfassungsrechtlich nicht als Teil des Kabinetts gilt.     
-Ich habe mir in der Recherche erst einen groben Überblick über das Thema verschafft und dann das Codebuch angegelegt. In extra Dokumenten haben ich meine Recherche zum Siegmund-Kabinett festgehalten, um anhand dessen die Edge- und Nodelist auszufüllen.&#x20;  
+Ich habe mir in der Recherche erst einen groben Überblick über das Thema verschafft und dann das Codebuch angegelegt. In extra Dokumenten haben ich meine Recherche zum Siegmund-Kabinett festgehalten, um anhand dessen die Edge- und Nodelist auszufüllen.  
 Geprüft habe ich meine Listen mit Graphguard und Palladio.   
 Veröffentlichungen von Akteuren in einem magazin oder einer Zeitschrift, etc. wurden mit dem Attribut “participant” gekennzeichnet.
 
 
-#### Quellen 
-Zwischen 19.12 und 23.12 aufgerufen:&#x20;
+### Quellen 
+Zwischen 19.12 und 22.12 aufgerufen:
 
 ​[https://www.bundestag.de/abgeordnete/biografien/R/reichardt\_martin-1046710](https://www.bundestag.de/abgeordnete/biografien/R/reichardt_martin-1046710)​[https://www.bundestag.de/abgeordnete/biografien/R/reichardt\_martin-1046710](https://www.bundestag.de/abgeordnete/biografien/R/reichardt_martin-1046710)​  
 ​[https://www.belltower.news/nur-maenner-siegmunds-rechtsextremes-gruselkabinett-167773/](https://www.belltower.news/nur-maenner-siegmunds-rechtsextremes-gruselkabinett-167773/)​  
