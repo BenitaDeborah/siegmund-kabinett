@@ -12,6 +12,20 @@ party = Parteizugehörigkeit zum Zeitpunkt der Erhebung, cdu, afd, bsw, etc.
 birthyear = Geburtsjahr   
 function = Kabinett_Siegmund - für alle Minister und die Pressesprecherin  
 
+
+Namens-Erklärungen: 
+Potsdamer-Treffen: Remigrationstreffen in Potsdam
+HDJ: Heimattreue Deutsche Jugend e. V. (HDJ)
+Sezession: Magazin Sezession
+Junge Freiheit: Junge Freiheit Wochenblatt
+CDU: Christlich Demokratische Union (Partei)
+IB: Identitäre Bewegung
+VAG: ​Vereinigung Alter Gothen e.V.
+Pokerrunde: der innere Zirkel um Ulrich Siegmund
+Antaios: Antaios Verlag
+Junge Nationalisten: die Jugendorganisation der NPD
+
+
 ### Edgelist
 from = Sendende ID ungerichtet
 to = Empfänger ungerichtet
