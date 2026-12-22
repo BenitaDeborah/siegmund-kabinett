@@ -1,95 +1,51 @@
-from,to,time,relation
-us,ju,2009,member
-us,ltsa,2016,member
-us,afd,2014,member
-us,pt,2023,participant
-us,cdu,2008,member
-us,poru,2025,leader
-mab,afd,2014,member
-mab,ltsa,2016,member
-mr,afd,2015,member
-mr,goek,2020,contact
-mr,df,2017,member
-mr,bh,,contact
-mr,afdsa,2018,leader
-ln,afd,2017,member
-ln,hdj,1996,leader
-ln,afdfm,2019,justiziar
-ln,afdfblt,2019,justiziar
-ln,us,,justiziar
-ln,cm,2024,justiziar
-ln,ja,2019,participant
-ln,ltbw,,justiziar
-mib,nr,2015,participant
-mib,ifsp,2018,participant
-mib,s,2016,participant
-mib,m,2020,participant
-mib,dk,2020,participant
-mib,jf,2024,participant
-mib,oa,2026,participant
-bb,afd,2018,member
-bb,tori,2024,justiziar
-bb,afdfb,2020,justiziar
-bb,jn,2012,participant
-pk,cdu,1977,member
-pk,ib,2019,member
-pk,vag,2014,leader
-pk,kr,2024,participant
-pk,mk,2023,contact
-pk,goek,2023,contact
-pk,ms,2019,contact
-pk,dvvr,2014,leader
-gok,afd,,member
-gok,ltsa,2021,member
-gok,afdfsa,2021,leader
-gok,tb,,contact
-rm,afd,,member
-rm,df,,contact
-rm,bh,,contact
-sms,bz,2025,leader
-sms,bz,2023,participant
-sms,oa,,participant
-sms,hf,,contact
-mk,afd,2016,member
-mk,ju,1991,member
-mk,cdu,1991,member
-mk,ep,2019,member
-mk,a,2023,participant
-mk,ms,2023,contact
-mk,goek,2023,contact
-mk,nr,2023,participant
-mk,df,,participant
-mk,bh,,contact
-goek,a,2002,leader
-goek,s,2003,leader
-goek,nr,,participant
-goek,ib,,participant
-goek,jf,1993,participant
-goek,df,,participant
-goek,bh,,contact
-ms,ib,2015,leader
-ms,goek,2012,contact
-ms,nr,,participant
-ms,a,2015,participant
-ms,pt,2023,participant
-tora,afd,2013,member
-tora,poru,,participant
-tora,ltsa,2026,leader
-tora,afdsa,2026,leader
-bh,afd,2013,leader
-bh,nr,2007,participant
-bh,jf,2008,participant
-bh,ju,1986,member
-bh,afdft,2014,leader
-bh,df,2015,leader
-bh,s,2014,participant
-bh,a,,participant
-bh,ms,,contact
-bh,dk,,contact
-tori,afd,,member
-tb,jn,2018,participant
-gok,poru,,participant
-mab,poru,,participant
-mr,poru,,participant
-goek,ifsp,2000,leader
-ms,ifsp,2015,participant
+id,name,type,sex,party,birthyear,funktion
+us,Ulrich Siegmund,1,2,AfD,1990,Kabinett_Siegmund
+mab,Matthias Büttner,1,2,AfD,1983,Kabinett_Siegmund
+mr,Martin Reichardt,1,2,AfD,1969,Kabinett_Siegmund
+ln,Laurens Nothdurft,1,2,AfD,1981,Kabinett_Siegmund
+mib,Michael Beleites,1,2,,1964,Kabinett_Siegmund
+bb,Bennet Brämer,1,2,AfD,1987,Kabinett_Siegmund
+pk,Peter Kurth,1,2,,1960,Kabinett_Siegmund
+gok,Gordon Köhler,1,2,AfD,1987,Kabinett_Siegmund
+rm,Rene Meiß,1,2,AfD,1978,Kabinett_Siegmund
+sms,Sophie-Marie Schulz,1,1,,1999,Kabinett_Siegmund
+afd,Alternative für Deutschland,2,,,2013,
+pt,Potsdamer-Treffen,2,,,2023,
+ju,Junge Union,2,,,1947,
+ltsa,Landtag Sachsen-Anhalt,2,,,,
+goek,Götz Kubitschek,1,2,,1970,
+df,Der Flügel,2,,,2015,
+hdj,HDJ,2,,,,
+cm,Compact-Magazin ,2,,,2010,
+ja,Jungadler,2,,,,
+ltbw,Landtag Baden-Württemberg,2,,,,
+afdfm,AfD-Fraktion in Magdeburg,2,,,,
+afdfblt,AfD-Fraktion im bayerischen Landtag,2,,,,
+nr,Neue Rechte,2,,,,
+ifsp,Institut für Staatspolitik,2,,,,
+s,Sezession,2,,,2003,
+dk,Die Kehre,2,,,,
+m,Manuscriptum,2,,,,
+jf,Junge Freiheit,2,,,1986,
+oa,Ostdeutsche Allgemeine,2,,,,
+afdfb,AfD-Fraktion in Brandenburg,2,,,,
+cdu,CDU,2,,,,
+ib,IB,2,,,,
+vag,VAG,2,,,,
+dvvr,Diözesanvermögensverwaltungsrat,2,,,,
+afdfsa,AfD-Fraktion in Sachsen-Anhalt,2,,,,
+poru,Pokerrunde,2,,,,
+bz,Berliner Zeitung,2,,,,
+ep,Europäisches Parlament,2,,,,
+a,Antaios,2,,,,
+mk,Maximilian Krah,1,2,AfD,1977,
+ms,Martin Sellner,1,2,,1989,
+tora,Tobias Rausch,1,2,AfD,1990,
+bh,Björn Höcke,1,2,AfD,1972,
+afdft,AfD-Fraktion Thüringen,2,,,,
+tori,Tony Riller,1,2,AfD,1992,
+tb,Tim Ballschuh,1,2,,1990,
+jn,Junge Nationalisten,2,,,1969,
+afdsa,AfD Sachsen-Anhalt,2,,,,
+kr,Kevin Richter,1,2,,,
+hf,Holger Friedrich,1,2,,,
