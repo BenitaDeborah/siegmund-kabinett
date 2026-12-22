@@ -26,8 +26,8 @@ Junge Nationalisten: die Jugendorganisation der NPD
 
 
 ## Edgelist
-from = Sendende ID ungerichtet
-to = Empfänger ungerichtet
+from = Sendende ID ungerichtet  
+to = Empfänger ungerichtet    
 time = Zeitpunkt des Erstkontakt   
 relation = definiert die Art der Beziehung: 
 - member (Mitgliedschaft)
