@@ -1,4 +1,4 @@
-# Codebuch fürs Testat
+# Codebuch für die Netzwerkanalyse zum Regierungskabinett
 
 Ich untersuche das Grusel-Kabinett von Ulrich Siegmund in Sachsen-Anhalt. 
 
